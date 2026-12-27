@@ -64,6 +64,7 @@ public class CustomerService {
             );
 
         } catch (DataIntegrityViolationException ex) {
+
             throw new ResponseStatusException(
                     HttpStatus.CONFLICT,
                     "Customer already exists or violates a database constraint",
