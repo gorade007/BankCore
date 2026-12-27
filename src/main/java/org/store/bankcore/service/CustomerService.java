@@ -12,6 +12,7 @@ import org.store.bankcore.dto.CreateCustomerRequest;
 import org.store.bankcore.dto.CustomerResponse;
 import org.store.bankcore.entity.Customer;
 
+import java.time.OffsetDateTime;
 import java.util.Locale;
 import java.util.UUID;
 
