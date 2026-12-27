@@ -63,7 +63,6 @@ public class CustomerService {
                     saved.getStatus()
             );
 
-
         } catch (DataIntegrityViolationException ex) {
             throw new ResponseStatusException(
                     HttpStatus.CONFLICT,
