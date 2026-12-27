@@ -1,4 +1,4 @@
-package org.store.bankcore;
+package org.store.bankcore.repo;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;

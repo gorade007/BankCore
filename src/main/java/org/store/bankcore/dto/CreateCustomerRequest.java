@@ -20,7 +20,11 @@ public record CreateCustomerRequest(
     String email,
 
     @Size(max = 50)
-    String phoneNumber
+    String phoneNumber,
+
+    @NotBlank
+    @Size(min = 12, max = 72)
+    String password
 ){
 
 }
